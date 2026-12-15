@@ -6,6 +6,8 @@
   <title>A Moment in Time — Stories</title>
   <!-- Keep the existing website theme. This file lives in /stories/. -->
   <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"> <!--  https://icons.getbootstrap.com     <i class="bi bi-stickies-fill"></i>  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/rpg-awesome/0.2.0/css/rpg-awesome.min.css"> <!--  https://nagoshiashumari.github.io/Rpg-Awesome/   <i class="ra ra-dragon"></i>   -->
   <style>
     /* =========================================================
        SHARED STORY READER — A Moment in Time
@@ -15,6 +17,13 @@
       width: min(1260px, calc(100% - 32px));
       margin: 32px auto 72px;
     }
+	
+	.chapter-body hr.scene-break {
+  border: 0;
+  border-top: 1px solid #a08264;
+  width: 60%;
+  margin: 1.5em auto;
+}
 
     .story-return {
       display: inline-block;
@@ -368,7 +377,7 @@
 </head>
 <body>
   <main class="story-page">
-    <a class="story-return" href="../index.html">← Return to World Codex</a>
+    <a class="story-return" href="../stories.html"><i class="bi bi-caret-left-fill"></i> Return to Story Archive</a>
 
     <section id="story-header" class="story-card story-header is-hidden" aria-label="Story information">
       <div id="story-title-bar" class="story-title-bar rating-unrated">
@@ -487,12 +496,21 @@
       notice.classList.remove('is-hidden');
     }
 
-    // Story files are controlled by the group's authors, like the bio files.
+    // Story files are controlled by the group's authors
     // This keeps their optional simple HTML formatting (b, i, links, etc.).
     // Only publish trusted, reviewed .txt files, as HTML inside them is parsed.
     function setFormattedContent(element, value) {
       element.innerHTML = value;
     }
+
+// Turn lines containing 3 or more hyphens into scene dividers.
+function formatSceneDividers(text) {
+  return String(text || '').replace(
+    /^[ \t]*-{3,}[ \t]*$/gm,
+    '<hr class="scene-break">'
+  );
+}
+
 
     // A blank note is hidden entirely. This is also called when switching
     // chapters, so notes from the previous chapter never carry over.
@@ -598,7 +616,10 @@
       document.getElementById('chapter-eyebrow').textContent = `Chapter ${chapter.number}`;
       document.getElementById('chapter-heading').textContent = chapter.title;
       displayOptionalNote('chapter-note', 'chapter-note-text', chapter.note);
-      setFormattedContent(document.getElementById('chapter-body'), chapter.body);
+      setFormattedContent(
+  document.getElementById('chapter-body'),
+  formatSceneDividers(chapter.body)
+);
       displayOptionalNote('chapter-end-note', 'chapter-end-note-text', chapter.endNote);
       const counter = `${position + 1} of ${chapters.length}`;
       document.getElementById('chapter-count-top').textContent = counter;
