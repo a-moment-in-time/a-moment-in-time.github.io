@@ -51,7 +51,7 @@ True age Unknown- Answers 28 if asked.
 
 [PALETTE]
 Skin Tone | #F7CC9E | Mortal Form
-Hair Color | #945d00 | Mortal Form
+Hair Color | #B37A5B | Mortal Form - Strawberry Blond
 Eye Color | #C8971B | Mortal Form
 Pendant Hue | #841DD3 | Magic/Aura color (True Drake Form Eye Color)
 Main Scale Color | #FFC54A | True Drake Form
