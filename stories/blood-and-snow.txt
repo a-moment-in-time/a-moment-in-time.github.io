@@ -47,9 +47,9 @@ SI:7 was the covert arm of Stormwind Intelligence, specializing in special opera
 
 “Alright enough.” the man, Saber, barked out before continuing. “The dwarves of Ironforge have been tailing this guy for a few months, then low and behold he shows up at their doorstep with another blazing theft. Been working with others, and their numbers just grew.”
 
-“Aye, must be serious if they’re callin’ on us fer help.” an older dwarf spoke up, walking over to the man giving the briefing. He wore a rust colored plate gear, clearly was no rogue, but rather served as the groups personal black smith. “Let’s have a look.” the human handed over a parchment that held all the details on what they were up against.
+“Aye, must be serious if they’re callin’ on us fer help,” an older dwarf remarked, approaching the man giving the briefing. He wore rust-colored plate armor, marking him as a warrior rather than a rogue, and served as the group’s personal blacksmith. He was trusted with assignment details when they concerned his work; knowing what an agent might face helped him prepare extra weapons, sturdier armor, or provisions for a longer outing. “Let’s have a look.” Saber handed him the parchment detailing what they were up against.
 
-“How’s it look Rusty?” the younger rogue asked while continuing the poker game.
+“How’s it look Rusty?” the younger rogue asked the dwarf while continuing the poker game.
 
 “Hmm, the lad’s got some hired help, that’s fer sure. Two humans, a dwarf, a gnome… a night elf?” the last one was a bit surprising, worthy of a raised eyebrow from Rusty.
 
@@ -129,9 +129,10 @@ Vega climbed to the back of his large beat of a mount once he set foot into the 
 Tracks in the Snow
 
 [CHAPTER_2]
-That same morning, beyond Ironforge's gates, a fresh blanket of snow lay across the hills of Dun Morogh. By midmorning, the sun had climbed above the distant mountain peaks, casting the land in shades of blue and purple where long shadows stretched across the snow. The young night elf was still nestled in his tree, a light layer of snow covering his body and cape. He had fallen asleep there despite the biting cold of the night.
 
-Talorn stirred quietly, his eyes opening to greet the day. He squinted against the sunlight reflecting painfully off the snow. It still felt far too early for him to be awake, especially after such a restless night. Talorn rubbed the back of his aching neck before running one of his hands through his hair, getting rid of some of the snow. Once he felt that he was more awake and aware of his surroundings he made his way down the tree, taking with him his great blades, two hefty, two-handed axes. Most weapons he had encountered in his travels were small, made for the smaller races of humans, dwarves… a sword to them would have been a dagger to him…
+That same morning, beyond Ironforge’s gates, a fresh blanket of snow lay across the hills of Dun Morogh. By midmorning, the sun had climbed above the distant mountain peaks, casting the land in shades of blue and purple where long shadows stretched across the snow. The young night elf was still nestled in his tree, a light layer of snow covering his body and cape. He had fallen asleep there despite the biting cold of the night.
+
+Talorn stirred quietly, his eyes opening to greet the day. He squinted against the sunlight reflecting painfully off the snow. It still felt far too early for him to be awake, especially after such a restless night. Talorn rubbed the back of his aching neck before running one of his hands through his hair, getting rid of some of the snow. Once he felt that he was more awake and  aware of his surroundings he made his way down the tree, taking with him his great blades, two hefty, two-handed axes. Most weapons he had encountered in his travels were small, made for the smaller races of humans, dwarves… a sword to them would have been a dagger to him…
 
 At the base of the tree, he paused to survey the land around him. He still wasn’t used to the snow and at times he had almost slipped on some of the slicker patches. He had once lived  near another snowy region, Winterspring, but had never visited it. Snow was still a new experience for him. So were the strange new races he had encountered. He had occasionally seen humans, but dwarves and gnomes were less familiar still. He had heard of their strange, wicked technology, but this was the first time he had seen them for himself. He sighed silently and made his way to the main area of the party.
 
@@ -161,7 +162,7 @@ It did not take too long as his eyes darted to a new area, and his body leaned f
 
 That was when he saw the second troll coming along the same path. It complicated things sure… but still as long as he could contain an element of surprise it would not be much of a problem. He could charge the first troll as soon as he jumped to the ground and with the second one caught unawares cleave him and be done with. In theory anyways. It SHOULD work. Weapons ready in hand he was ready to make his move…
 
-“Where in the hell did that fucking elf go?” It was the voice of the first human, Will, followed by a grunt of annoyance of the second one.
+“Where in the hell did that fucking elf go?” Will’s voice carried through the trees. The other human was with him, answering with an irritated grunt.
 
 Talorn froze in his movements. Oh those stupid, foolish humans and their loud annoying voices. He already saw the trolls snap their attention toward the sources of their voices and watch them unsheathe their weapons and quickly made their way toward them. The humans had little time to unsheathe their blades as the trolls came upon them, uttering words in their savage language. Talorn heard the sound of weapons clashing and the foreign curses from both alien races.
 
@@ -185,7 +186,23 @@ Silence once again took over the land, the two humans watched with terrifying ey
 
 The compliment was lost to the night elf, though he recognized the tone of praise. He ignored it as he walked over to his first kill. His eyes scanned the area, looking… looking…
 
-Ah there it was. With a bloodied hand he knelt down and picked up the broken tusk, inspecting it briefly before he stood up again. It was his now. Sheathing his bloody blades, he took one final look of the area, still feeling uneasy. However nothing else remained, just him and two humans… one of them cowardly… He took a deep breath, still feeling some of the blood dripping from his face and from his shoulder wound. He turned and started to walk back to the camp, wanting to clean himself, his armor and his blades. He better damn well get a decent amount for this.
+Ah there it was. With a bloodied hand he knelt down and picked up the broken tusk, inspecting it briefly before he stood up again. It was his now. Sheathing his bloody blades, he took one final look of the area, still feeling uneasy. Beyond the fallen trolls, only Will and the other human remained nearby. One of them had been more hindrance than help. Talorn took a deep breath, still feeling blood dripping from his face and his wounded shoulder. He turned and started back toward camp, wanting to clean himself, his armor, and his blades. He better damn well get a decent amount for this. The two humans followed behind him.
+
+----------
+
+By the time the three of them returned to camp, some of the troll blood had already dried against Talorn’s skin and armor. He drew his axes and drove both blades into a nearby log, then searched for rags and cloth to clean himself. Ugh… it even smelled bad. Finding some discarded rags and scraps of fur, he began wiping the blood from his face.
+
+Will and the other human were already recounting the fight when the dwarf and gnome came over. Talorn ignored their conversation, concentrating on wiping the blood from his face. The shorter two stared at him, his bloodied armor proof enough that he had done what he was hired to do. The local Frostmane trolls were nothing but trouble.
+
+Working on his armor now, Talorn felt the stinging pain of the wound on his shoulder. Some blood still dribbled from it and he knew any sudden movement at this time could possibly make it bleed more. He would need to treat it soon. At some point he will need to find some pauldrons to protect his shoulders… only recently he was able to get some gauntlets and bracers. His scarred hands and arms were thankful for that, even if they were not in the best shape… and a little rusty… Of course  this snowy environment did not help either. He was reluctant to take off any of his armor which made cleaning  it a little awkward… he ended up using some of the clearer rags to cover his wound, it will do for now.
+
+When most of the foul blood was removed from him did he make his way toward the little home, grabbing his blades and sheathing them. He bent at his knees at the doorway, not walking inside but looking in. He peered at some of the stolen contraband that was stored, in particular a platinum disc that was stored safely in a chest, which at the moment was open. Talorn stared at it with curiosity, he did not know anything about this histories of these smaller people but assumed that this artifact was very valuable. So much so that he knew some bodies were buried out here because of it.
+
+His eyes then fell upon on the other person who was eyeing the disc as well, the dwarf Ironcleave, who now was staring at him, anticipating. The night elf's hand reached outward, showing the bloody tusk and with his other hand raised 2 fingers before making a motion of slicing his throat. His face grinning a little over his simple victory, he had to admit to himself he savored the intense feeling of fury that swelled within him and often it was fueled by his dislike of… his own people.
+
+A nod of approval from Cleave, it was the only way to communicate with the night elf. He barked out a name, Rodi, which belonged to the other dwarf. Rodi approached the little home and Talorn shifted aside to allow room for the smaller person. An exchange of words between the two dwarves, as if Rodi was relying any information that he may have gathered from the humans. Their language sounded harsh to Talorn's ears… he suspected half the time they were inebriated and they were suppose to sound like that…  A slap to his shoulder from Rodi and he turned his head to look down at him, where the dwarf nodded, meaning to follow him.
+
+They walked out of the safety of the camp to a more secluded area, away from the ears and eyes of others. Here Rodi pulled from his doublet a small pouch which he tossed to Talorn. The night elf caught it, hearing the jingle of coins and from feeling of the weight of it, it was a generous amount. All the more reason for this secretiveness… that or he suspected that some of this pay was also meant for the humans but… not anymore. Rodi motioned toward the pouch, to the tusk Talorn held and then gestured out toward the lands. The Night elf could only assume that he was paid well because of what he did, but suspected he would be continued to be paid as such if anyone else still continued to be in their way. Heh. So there is a higher pay for results then? Perhaps this line of work wasn't too bad after all… Their eyes exchanged their mutual understanding before took his leave back to the camp. Leaving the night elf alone in the wilds, where he resumed his patrol a dark grin forming on his face.
 
 ----------
 
@@ -215,39 +232,21 @@ Vega’s first stop was the mighty Hall of Explorers, home to the famed Ironforg
 
 “Alright lads, I’ll be taken it from here.” Vega spoke, climbing back to his feet. “Thanks for the incite.”
 
-“Remember, lad, we need Cleave taken alive. We need to know what he plans to do with those discs an' where he's stashin' them.” Vega gave a nod, then left the group and the library as he gave a sharp whistle to call his saber over from where it lay by the wall. Quickly mounting up, he issued it to run.
+“Remember, lad, we need Cleave taken alive. We need to know what he plans to do with that disc an' where he's stashin' it.” Vega gave a nod, then left the group and the library as he gave a sharp whistle to call his saber over from where it lay by the wall. Quickly mounting up, he issued it to run.
 
------
+----------
 
 There was a light snow fall as Vega and his saber Storm entered into the frozen land of Dun Morogh. The first order of business was to head to Kharanos, a bustling little town nestled among the mountain peaks, there he could scout around to see if any of his targets passed by for supplies… and get himself a bite to eat…
 
-The small dwarf town was definitely not designed with a night elf in mind. Just getting in through the door way to the bar meant ducking down low, nearly down to his knees. Inside had a little more head room, but everything was still designed for someone half his own height. Still, it didn’t stop him from taking a seat and ordering up some ail and a small meal. While he waited for his order, he inquired about any unusual activity in town or any strange people passing by, like another night elf. He was rewarded with something at least, the bar did have a small break-in in the late hours, a small group stealing some food and ail among other things before quickly fleeing. It wasn’t much help, but helped in the rogues thought that they musts till be in the area, camping out most likely.
+The small dwarf town was definitely not designed with a night elf in mind. Just getting in through the door way to the bar meant ducking down low, nearly down to his knees. Inside had a little more head room, but everything was still designed for someone half his own height. Still, it didn’t stop him from taking a seat and ordering up some ail and a small meal, he would need the energy for the hours of searching ahead in Dun Morogh’s bitter cold, and there was no sense braving it on an empty stomach. While he waited for his order, he inquired about any unusual activity in town or any strange people passing by, like another night elf. He was rewarded with something at least, the bar did have a small break-in in the late hours, a small group stealing some food and ail among other things before quickly fleeing. It wasn’t much help, but helped in the rogues thought that they musts till be in the area, camping out most likely.
 
 Having finished his meal and downed his drink, Vega set back on his way, but knowing with the snow fall even as light as it was, any hope of finding tracks was nil at best, but tracks were not the only way of tracking a quarry.
 
 The day was passing by, the sun was coming closer to the hill tops, indeed, this was a lot of ground to cover. His dark complexion, dark-blue armor, and feline mount made him stand out against the white snow. Night would be a better time to scout, but it could also make things more difficult. A glint in the snow caught his eye. He stopped to investigate and found a discarded food tin, as though someone had been eating on the move. Indeed, though it was nearly fully hidden from the snow fall, there were traces of tracks going through the area. It could have been any random adventurer, but those native to these lands had more respect than this, even newcomers were warned about doing deeds like this.
 
-Vega let out a unique whistle that told his saber to start to prowl, they were starting their work, and the rogue would go the rest of the way on foot.
+Vega let out a distinctive whistle, signaling Storm to prowl while he continued the search on foot. The faint tracks near the discarded tin gave him a direction, at least, and he followed them into the hills before the falling snow could bury them entirely.
 
-----------
-
-Approaching the camp, Talorn unsheathed his weapons and with a heft of both of arms, slammed down their blades onto a tree log. The axes held tightly in place, the young night elf searched about the camp for rags and cloths to wipe away the filth of troll blood on him. Ugh… it even smelled bad. Finding some discarded rags and some fur, he grabbed them and wiped at his face, trying to rid of the blood that had dried on him.
-
-He ignored the conversation that started from the two humans and the dwarf and gnome that approached them. The shorter two stared at him, seeing the blood covered elf but immediately knew that he had done what he was hired to do, even if it was the local Frostmane trolls that frequent this area. Those trolls were nothing but trouble.
-
-Working on his armor now, Talorn felt the stinging pain of the wound on his shoulder. Some blood still dribbled from it and he knew any sudden movement at this time could possibly make it bleed more. He would need to treat it soon. At some point he will need to find some pauldrons to protect his shoulders… only recently he was able to get some gauntlets and bracers. His scarred hands and arms were thankful for that, even if they were not in the best shape… and a little rusty… Of course  this snowy environment did not help either. He was reluctant to take off any of his armor which made cleaning  it a little awkward… he ended up using some of the clearer rags to cover his wound, it will do for now.
-
-When most of the foul blood was removed from him did he make his way toward the little home, grabbing his blades and sheathing them. He bent at his knees at the doorway, not walking inside but looking in. He peered at some of the stolen contraband that was stored, in particular a platinum disc that was stored safely in a chest, which at the moment was open. Talorn stared at it with curiosity, he did not know anything about this histories of these smaller people but assumed that this artifact was very valuable. So much so that he knew some bodies were buried out here because of it.
-
-His eyes then fell upon on the other person who was eyeing the disc as well, the dwarf Ironcleave, who now was staring at him, anticipating. The night elf's hand reached outward, showing the bloody tusk and with his other hand raised 2 fingers before making a motion of slicing his throat. His face grinning a little over his simple victory, he had to admit to himself he savored the intense feeling of fury that swelled within him and often it was fueled by his dislike of… his own people.
-
-A nod of approval from Cleave, it was the only way to communicate with the night elf. He barked out a name, Rodi, which belonged to the other dwarf. Rodi approached the little home and Talorn shifted aside to allow room for the smaller person. An exchange of words between the two dwarves, as if Rodi was relying any information that he may have gathered from the humans. Their language sounded harsh to Talorn's ears… he suspected half the time they were inebriated and they were suppose to sound like that…  A slap to his shoulder from Rodi and he turned his head to look down at him, where the dwarf nodded, meaning to follow him.
-
-They walked out of the safety of the camp to a more secluded area, away from the ears and eyes of others. Here Rodi pulled from his doublet a small pouch which he tossed to Talorn. The night elf caught it, hearing the jingle of coins and from feeling of the weight of it, it was a generous amount. All the more reason for this secretiveness… that or he suspected that some of this pay was also meant for the humans but… not anymore. Rodi motioned toward the pouch, to the tusk Talorn held and then gestured out toward the lands. The Night elf could only assume that he was paid well because of what he did, but suspected he would be continued to be paid as such if anyone else still continued to be in their way. Heh. So there is a higher pay for results then? Perhaps this line of work wasn't too bad after all… Their eyes exchanged their mutual understanding before took his leave back to the camp. Leaving the night elf alone in the wilds, where he resumed his patrol a dark grin forming on his face.
-
-----------
-
-The snowfall started to ease up as Vega trekked his way through the hills. The tracks he had been following were difficult to trace, at times they vanished, others they were obscured by animal tracks. He had done well at keeping with them however, and was rewarded just as the sun was about to fall behind the mountains.
+As the snowfall eased, keeping to the trail became a little easier, though it was still slow work. In places the tracks vanished beneath fresh snow; elsewhere, they were lost among animal prints. Vega picked them up wherever he could and was rewarded just as the sun began to sink behind the mountains.
 
 Bodies.
 
@@ -271,9 +270,9 @@ The gnome fell into a state of unease, as if he knew someone was there, the soun
 
 Now, he could set his sights on the rest of the party.
 
---------
+----------
 
- The sun had disappeared behind the gathering of gray clouds. It seemed like it would snow again very soon and this time it would not just be a light flutter of it. Talorn shivered a little at the thought. It was still a little too cold for him out here and he adjusted the red scarf around his mouth more, his hot breath keeping his face warm.
+The sun had disappeared behind the gathering of gray clouds. It seemed like it would snow again very soon and this time it would not just be a light flutter of it. Talorn shivered a little at the thought. It was still a little too cold for him out here and he adjusted the red scarf around his mouth more, his hot breath keeping his face warm.
 
 He was once again in the safety of the trees. It was the best method of travel for him, easy as it was to move about from them, moving so lightly that he hardly disturbed the snow that rested on them. It was better than traveling on the snow which could leave potential tracks… which he had done earlier fighting the trolls… no matter.
 
@@ -295,7 +294,7 @@ He paused again in his movements as he came across the second body of the other 
 
 Feeling the familiar weight of his axes upon his body, the warrior silently made his way back to the trees. He had to warn Cleave, it was time to leave camp along with any others that were still alive. He unsheathed one of his axes as he silently made his way back to camp, not knowing who would be there… or… if the newcomer had beat him to them.
 
---------
+----------
 
 The two Dwarves, that was all that was left of this party, them and the so called Night Elf that was spotted leaving with them… though Vega was starting to have his doubts about it. The elf could have been asked to guide them out, unaware of who they were, or maybe just a quick hired help for their theft then parted ways after. Either way, Vega hadn’t seen any trace of him, but he also knew that didn’t mean the possibility of him not being around at all, and if he’s a rogue like they speculated, well that just makes things more fun…
 
@@ -557,7 +556,7 @@ The blow was enough to cause the warrior to momentarily be stunned, and Vega use
 
 “Yeah… I plan to… you guys have fun with this one… I’ll be at the medical center…” with that, Vega excused himself from the bunch, climbed back onto his feline, and slowly started off…
 
---------
+----------
 
 By the time Talorn regained his senses, the cell was locked behind him. The last thing he remembered clearly was the blow to his head; now his bound arms ached, heavy locks rattled, and dwarven voices surrounded him. His breath came fast. More than anything, he wanted to be angry, but the fear swallowed every other feeling.
 
@@ -629,7 +628,7 @@ Graystone at this point had sighed heavily as he was observing this situation. T
 
 "I don't care!" barked Graystone. "We wanted Cleave, not one o' his hired brutes. He brought the brat here, an' he's damn well goin' to make him talk."
 
---------
+----------
 
 Vega marched along with his saber Storm through the halls of Ironforge, now that the annoying warrior was finally out of his hair. He could take a breather and relax… man he could go for a drink right now… perhaps it would dull the pain in his back… His feline walked to the inner ring of the city, pausing in front of a building etched into the rock. With care the rogue slid from his saddle, unstrapped his harness housing his twin blades and looped the strap through one of the rings on his mount's harness.  Giving a command in his native tongue, the rogue told his mount to lay, with a snort did the massive saber obey the order, padding over to a spot along the wall and laying his large frame down while his master stepped into the building.
 
@@ -921,7 +920,7 @@ The rogue noticed the untrusting look the boy was giving him, but paid it no min
 
 “Well… get him cleaned up for one… get his wounds looked at… past that… I’m… not sure…” Vega sighed, glancing back at the warrior… it was like a stray thought in back of the rogue's mind, but the boy did sort of remind him of himself in some ways…
 
------
+----------
 
 As they made their way through Ironforge, Talorn kept his eyes firmly on the ground despite the grandeur of the city. The heat rising from the Great Forge only reminded him how deep underground they were. He followed Vega’s boots, afraid to look up at the stone overhead.
 
@@ -1857,7 +1856,7 @@ He bit at his lip looking at it. It was the only shelter left for him and despit
 
 He fell on his knees before the lonely house, the setting sun behind him, casting his long shadow into the home's opening. He hung his head as he closed his eyes tightly, trying hard to fight back the dark thoughts that swelled within him… however… those thoughts… those instincts had kept him alive thus far… they were hard to push back.
 
-------
+----------
 
 Vega prepared Storm for another trip into the snow, grumbling as he worked. Rusty had made him sit and clear his head first, then insisted on fresh dressings for his back. Even with those measures, Vega was far from pleased about setting out again.
 
@@ -1891,7 +1890,7 @@ The sun was setting when Vega finally pasted the front gates of Ironforge and he
 
 Once he and Storm made it down the grand path way leading from the city they struck out a path into the bush on a more direct path to where he… heh… would he be hoping Talorn will be there? He couldn’t really say, perhaps a small part of him did hope to find him at that hide out of those thugs, if not he’d hope the boy had some sense to seek shelter in one of the caves scattered around this land… though Tal’s fears may keep him from even doing that.
 
--------------
+----------
 
 Cutting through the woods Vega was making good time, Storm was well equip for maneuvering around the thick brush, bounding over falling trees, and his large size kept the more hostile wildlife from thinking twice about hindering their progression.
 
@@ -2455,7 +2454,7 @@ Vega wasted no time easing himself onto his side on his bed, oh that felt good, 
 
 It did not take long for the warrior to make his simple little nest. A few passerby's  stopped to look and he gave a little scowl in warning, but then Talorn remembered what Vega told him and he attempted to smile. He did not know if that did any good, but some of the people smiled back.
 
-------
+----------
 
 He did not know exactly how long he slept for but it was very comfortable rest. Far better than where he had slept last night. He rubbed his eyes, blinking at his surroundings. He knew he could not stay out here for much longer… as much as he wanted to…
 
